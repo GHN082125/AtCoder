@@ -8,7 +8,7 @@ int main() {
     cin >> k;
     string s;
     cin >> s;
-    for (int i = 0; i < s.size(); i++) {
+    for (int i = 0; i < (int)s.size(); i++) {
         s[i]=(s[i]-'A'+k)%26+'A';
     }
     cout << s;
