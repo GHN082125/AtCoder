@@ -11,10 +11,10 @@ int main() {
     int i=0;
     long long cnt=0;
     string re="";
-    while (i<s.size()) {
+    while (i<(int)s.size()) {
         cnt=1;
         i++;
-        while (i<s.size()&&s[i]==s[i-1]) {
+        while (i<(int)s.size()&&s[i]==s[i-1]) {
             i++;
             cnt++;
         }
